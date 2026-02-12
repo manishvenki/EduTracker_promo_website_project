@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/EduTracker_promo_website_project/static/css/main.b91a6672.css",
+    "main.js": "/EduTracker_promo_website_project/static/js/main.e6f5b892.js",
+    "index.html": "/EduTracker_promo_website_project/index.html",
+    "main.b91a6672.css.map": "/EduTracker_promo_website_project/static/css/main.b91a6672.css.map",
+    "main.e6f5b892.js.map": "/EduTracker_promo_website_project/static/js/main.e6f5b892.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b91a6672.css",
+    "static/js/main.e6f5b892.js"
+  ]
+}
